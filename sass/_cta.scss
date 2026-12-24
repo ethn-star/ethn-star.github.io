@@ -1,0 +1,63 @@
+/*----------------------------------------*/
+/*  CTA Section CSS
+/*----------------------------------------*/
+.cta-section {
+	position: relative;
+	margin-bottom: 100px;
+}
+
+.cta-section:after {
+	content: "";
+	position: absolute;
+	width: 67%;
+	height: 100%;
+	right: 0;
+	top: 0;
+	background: #222222;
+	z-index: 2;
+}
+
+.cta-section .cta-image-box {
+	position: absolute;
+	width: 50%;
+	height: 100%;
+	left: 0;
+	background-image: url("../img/cta-img.jpg");
+	background-image: image-set(url('../img/cta-img.avif') type('image/avif'), url('../img/cta-img.jpg') type('image/jpeg'));
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.cta-section .container {
+	position: relative;
+	z-index: 9;
+}
+
+.cta-section .cta-content h2 {
+	color: #fff;
+}
+
+.cta-section .cta-content p {
+	color: #fff;
+	margin-bottom: 30px;
+}
+
+.cta-section .cta-content .cta-img-icon {
+	display: inline-block;
+	height: 80px;
+	position: relative;
+	width: 50px;
+	margin-right: 40px;
+	margin-bottom: 30px;
+}
+
+.cta-section .cta-content .cta-img-icon:last-child {
+	margin-right: 0;
+}
+
+.cta-section .cta-content .cta-img-icon img {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	max-height: 100%;
+}

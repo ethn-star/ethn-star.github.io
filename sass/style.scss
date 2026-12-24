@@ -1,0 +1,59 @@
+/*! Arcade 3.0.0 | Colorlib | https://colorlib.com | Licence: LICENSE.md */
+// Edit the Sass, never the css/ output: `npm run css` builds css/style.css and css/style.min.css.
+
+@import "fonts";
+
+// Kit module CSS (copied unchanged from the upgrade kit into css/kit/), before Bootstrap and the
+// theme, where owl.carousel.css and magnific-popup.css were. Swiper's CSS stays its own <link>.
+@import "../css/kit/icons";
+@import "../css/kit/sliders";
+@import "../css/kit/filter";
+@import "../css/kit/gallery";
+@import "../css/kit/map";
+@import "../css/kit/form";
+@import "../css/kit/avif-fallback";
+
+// Bootstrap 5.3.8 from the vendored Sass (vendor/bootstrap/5.3.8/scss/, unchanged) with the
+// Bootstrap 4 proportions the design was drawn with; only the parts the pages use.
+@import "bootstrap-variables";
+@import "../vendor/bootstrap/5.3.8/scss/mixins/banner";
+@include bsBanner("");
+@import "../vendor/bootstrap/5.3.8/scss/functions";
+@import "../vendor/bootstrap/5.3.8/scss/variables";
+@import "../vendor/bootstrap/5.3.8/scss/variables-dark";
+@import "../vendor/bootstrap/5.3.8/scss/maps";
+@import "../vendor/bootstrap/5.3.8/scss/mixins";
+@import "../vendor/bootstrap/5.3.8/scss/utilities";
+@import "../vendor/bootstrap/5.3.8/scss/root";
+@import "../vendor/bootstrap/5.3.8/scss/reboot";
+@import "../vendor/bootstrap/5.3.8/scss/type";
+@import "../vendor/bootstrap/5.3.8/scss/images";
+@import "../vendor/bootstrap/5.3.8/scss/containers";
+@import "../vendor/bootstrap/5.3.8/scss/grid";
+@import "../vendor/bootstrap/5.3.8/scss/transitions";
+@import "../vendor/bootstrap/5.3.8/scss/nav";
+@import "../vendor/bootstrap/5.3.8/scss/pagination";
+@import "../vendor/bootstrap/5.3.8/scss/helpers";
+@import "../vendor/bootstrap/5.3.8/scss/utilities/api";
+
+@import "compat";
+
+// Theme
+@import "base";
+@import "header";
+@import "hero";
+@import "intro";
+@import "services";
+@import "cta";
+@import "milestones";
+@import "projects";
+@import "clients";
+@import "footer";
+@import "pages";
+@import "about";
+@import "service-page";
+@import "blog";
+@import "contact";
+@import "portfolio";
+@import "responsive";
+@import "upgrade";

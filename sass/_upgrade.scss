@@ -1,0 +1,129 @@
+// 3.0 additions: rules that are not part of the 1.0 theme
+
+// Menu toggler: a <button> since 3.0 (a <div> in 1.0), reset to the old box
+.nav-switch {
+	background: none;
+	border: 0;
+	padding: 0;
+	font: inherit;
+	line-height: 1;
+	color: inherit;
+	cursor: pointer;
+}
+
+@media (max-width: 767px) {
+	.nav-switch {
+		font-size: 30px;
+		color: #fff;
+		min-width: 44px;
+		min-height: 44px;
+	}
+	.nav-menu.is-open {
+		display: block;
+	}
+}
+
+// Progress rings: SVG instead of circle-progress.js's canvas (same 195 px ring, 20 px stroke)
+.circle-progress .prog-circle {
+	width: 195px;
+	margin-left: auto;
+	margin-right: auto;
+	color: #baff00;
+}
+
+.circle-progress .prog-circle svg {
+	vertical-align: baseline;   // inline, like 1.0's canvas (keeps the ring's line-box height)
+}
+
+// The hero headline of the first slide is the page h1 since 3.0 (h2 in 1.0): keep the h2 spacing
+.slide-content h1 {
+	margin-bottom: 10px;
+}
+
+// Skip link (3.0)
+.skip-link:focus {
+	position: absolute !important;
+	top: 10px;
+	left: 10px;
+	z-index: 1000;
+	padding: 10px 16px;
+	background: #baff00;
+	color: #222;
+	font-weight: 700;
+}
+
+// Scrim between the photo and the white header/hero text (3.0: the replacement photos are lighter
+// than 1.0's dark bronze ones; white text needs 4.5:1)
+.hero-slider .hero-slide-item {
+	box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, 0.45);
+}
+
+.page-header-section {
+	box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, 0.5);
+}
+
+.promo-box {
+	box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, 0.45);
+}
+
+// Credit link: Bootstrap 4's #007bff measured 3.97:1 on white; underlined so it reads as a link in the line
+.footer-section .copyright a {
+	color: #0056b3;
+	text-decoration: underline;
+}
+
+// Contact form: visible labels (3.0; 1.0 had placeholders only)
+.contact-form label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 13px;
+	font-weight: 500;
+	color: #222;
+}
+
+.contact-form [data-form-status] {
+	margin-top: 20px;
+}
+
+.contact-form textarea {
+	min-height: 0;
+}
+
+// Click-to-load map placeholder (kit map.js) in the old map box
+.map-area.kit-map {
+	--kit-map-bg: #f0f0f0;
+	--kit-map-color: #222;
+}
+
+.map-area .kit-map__address {
+	color: #555;
+}
+
+.map-area .kit-map__actions a {
+	color: #0056b3;
+}
+
+// Form fields: a visible focus ring (1.0 removed it with outline: none)
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+	outline: 2px solid #222;
+	outline-offset: 2px;
+}
+
+// Service slider dots: vertically centred beside the photo, as Owl's .owl-controls grid drew them
+.service-slider .owl-controls {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.service-slider .owl-dots {
+	display: block;
+}
+
+// Journal search result line (3.0)
+.search-note {
+	margin-bottom: 40px;
+	color: #222;
+}

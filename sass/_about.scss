@@ -1,0 +1,145 @@
+/*----------------------------------------*/
+/*  About page CSS
+/*----------------------------------------*/
+.testimonials-section {
+	position: relative;
+	margin: 60px 0;
+}
+
+.testimonials-section h1,
+.testimonials-section .h1 {
+	color: #fff;
+}
+
+.testimonials-section:after {
+	content: "";
+	position: absolute;
+	width: 67%;
+	height: 100%;
+	right: 0;
+	top: 0;
+	background: #222222;
+	z-index: 2;
+}
+
+.testimonials-section .testimonials-image-box {
+	position: absolute;
+	width: 50%;
+	height: calc(100% + 120px);
+	left: 0;
+	top: -60px;
+	background-image: url("../img/cta-img.jpg");
+	background-image: image-set(url('../img/cta-img.avif') type('image/avif'), url('../img/cta-img.jpg') type('image/jpeg'));
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.testimonials-section .container {
+	position: relative;
+	z-index: 9;
+}
+
+.testimonials-section .qut {
+	color: #baff00;
+	font-size: 36px;
+	margin-bottom: 20px;
+}
+
+.ts-item p {
+	color: #fff;
+	font-style: italic;
+	margin-bottom: 50px;
+}
+
+.ts-item h4 {
+	font-size: 15px;
+	font-weight: 400;
+	color: #baff00;
+	margin-bottom: 0;
+}
+
+.ts-item span {
+	font-size: 12px;
+	color: #fff;
+}
+
+.team-member {
+	padding-right: 67px;
+	position: relative;
+}
+
+.team-member img {
+	min-width: 100%;
+}
+
+.team-member .member-info {
+	position: absolute;
+	padding-left: 35px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	width: 230px;
+	background: #fff;
+	bottom: 37px;
+	right: 0;
+	        box-shadow: 6px 7px 20px rgba(114, 114, 114, 0.21);
+	transition: all 0.4s;
+}
+
+.team-member .member-info h2 {
+	font-size: 30px;
+	margin-bottom: 0;
+}
+
+.team-member .member-info p {
+	color: #222222;
+	font-size: 15px;
+	font-weight: 500;
+	margin-bottom: 0;
+}
+
+.team-member:hover .member-info {
+	background: #baff00;
+	        box-shadow: 0px 0px 0px rgba(114, 114, 114, 0.21);
+}
+
+.promo-section {
+	padding-top: 90px;
+	padding-bottom: 150px;
+}
+
+.promo-text h1,
+.promo-text .h1 {
+	margin-bottom: 20px;
+}
+
+.promo-text p {
+	font-size: 16px;
+	font-weight: 500;
+	color: #222;
+	margin-bottom: 0;
+}
+
+.slide-num-holder.test-slider {
+	right: auto;
+	left: 100%;
+	bottom: -160px;
+	width: 160px;
+	height: 230px;
+	padding-right: 30px;
+	padding-top: 80px;
+}
+
+/* Headings on dark panels and photos: the highlighted word keeps white text and gets a thick lime
+   underline instead of a full lime tag, so the white words never sit on a lime backdrop. */
+.cta-section .sp-title span,
+.testimonials-section h2 span,
+.promo-box .promo-text h2 span {
+	background: none;
+	color: #fff;
+	padding: 0;
+	text-decoration: underline;
+	text-decoration-color: #baff00;
+	text-decoration-thickness: 0.14em;
+	text-underline-offset: 0.08em;
+	text-decoration-skip-ink: none;
+}

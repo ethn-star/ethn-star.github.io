@@ -1,0 +1,75 @@
+/*----------------------------------------*/
+/*  Header CSS
+/*----------------------------------------*/
+.header-area {
+	position: absolute;
+	width: 100%;
+	top: 0;
+	z-index: 50;
+}
+
+.logo-area {
+	float: left;
+	display: inline-block;
+	background: #121212;
+	padding: 20px 60px 30px;
+}
+
+.phone-number {
+	float: right;
+	display: inline-block;
+	padding: 5px 10px;
+	background: #baff00;
+	font-weight: 700;
+	letter-spacing: 1px;
+	margin-top: 30px;
+	margin-right: 50px;
+}
+
+.nav-switch {
+	display: none;
+}
+
+.nav-menu {
+	display: inline-block;
+	float: right;
+}
+
+.nav-menu ul {
+	list-style: none;
+}
+
+.nav-menu ul li {
+	display: inline;
+}
+
+.nav-menu ul li a {
+	display: inline-block;
+	padding: 40px 10px 5px;
+	text-transform: uppercase;
+	margin-right: 30px;
+	font-size: 14px;
+	color: #fff;
+	font-weight: 500;
+	position: relative;
+}
+
+.nav-menu ul li a:after {
+	position: absolute;
+	content: "";
+	width: 2px;
+	height: 0;
+	left: 50%;
+	margin-left: 1px;
+	top: 0;
+	background: #baff00;
+	transition: all 0.4s;
+}
+
+.nav-menu ul li a:hover:after {
+	height: 25px;
+}
+
+.nav-menu ul li.active>a:after {
+	height: 25px;
+}

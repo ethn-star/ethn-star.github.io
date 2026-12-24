@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Journal — Arcade Architecture</title>
+	<meta name="description" content="Notes from the Arcade studio on daylight, restoration, materials and minimalist residential design.">
+	<meta name="author" content="Colorlib">
+	<meta name="generator" content="Arcade 3.0.1">
+	<link rel="icon" href="img/favicon.ico" sizes="any">
+	<!-- Canonical URL: add <link rel="canonical"> with this page's live address once the site is online (see README, "SEO"). -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Arcade">
+	<meta property="og:title" content="Journal — Arcade Architecture">
+	<meta property="og:description" content="Notes from the Arcade studio on daylight, restoration, materials and minimalist residential design.">
+	<meta property="og:image" content="img/og-image.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<!-- Analytics: add your own Google Analytics 4 tag here (see README, "Analytics"), only after any consent your visitors need.
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+	<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+	-->
+	<link rel="preload" as="image" href="img/header-bg-1.avif" type="image/avif" fetchpriority="high">
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="vendor/fontawesome/7.3.1/css/fontawesome.subset.css?v=3.0.1">
+	<link rel="stylesheet" href="css/style.min.css?v=3.0.1">
+
+
+
+</head>
+<body>
+<!-- icons:start -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+<symbol id="i-newspaper" viewBox="0 0 24 24"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+</svg>
+<!-- icons:end -->
+	<a class="skip-link visually-hidden-focusable" href="#main">Skip to content</a>
+		
+	<!-- Header section start -->   
+	<header class="header-area">
+		<a href="index.html" class="logo-area">
+			<img src="img/logo.png" alt="Arcade" width="122" height="37">
+		</a>
+		<button type="button" class="nav-switch" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+			<svg class="lucide" aria-hidden="true"><use href="#i-menu"/></svg>
+		</button>
+		<div class="phone-number">+1 555 013 4223</div>
+		<nav class="nav-menu" id="site-nav" aria-label="Main">
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About us</a></li>
+				<li><a href="service.html">Services</a></li>
+				<li><a href="portfolio.html">Portfolio</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<!-- Header section end -->
+
+	<main id="main">   
+
+
+	<!-- Page header section start -->
+	<section class="page-header-section set-bg" style="background-image: url('img/header-bg-1.jpg'); background-image: image-set(url('img/header-bg-1.avif') type('image/avif'), url('img/header-bg-1.jpg') type('image/jpeg'));">
+		<div class="container">
+			<h1 class="header-title">News<span>.</span></h1>
+		</div>
+	</section>
+	<!-- Page header section end -->
+
+
+	<!-- Page section start -->	
+	<section class="page-section spad">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 col-md-12">
+					<!-- Blog post -->
+					<div class="blog-post">
+						<div class="thumb">
+							<a href="blog.html">
+								<picture>
+								  <source srcset="img/blog/1.avif" type="image/avif">
+								  <img src="img/blog/1.jpg" alt="Wooden spiral staircase" width="802" height="337">
+								</picture>
+							</a>
+						</div>
+						<div class="blog-content">
+							<div class="post-date">28 February 2018</div>
+							<h2><a href="blog.html">Designing homes around daylight</a></h2>
+							<div class="post-meta">
+								<a href="blog.html">John Doe <svg class="lucide" aria-hidden="true"><use href="#i-star"/></svg></a> 
+								<a href="blog.html?q=Residential">Residential <svg class="lucide" aria-hidden="true"><use href="#i-newspaper"/></svg></a> 
+								<a href="blog.html">23 <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg></a> 
+								<a href="blog.html">6 <svg class="lucide" aria-hidden="true"><use href="#i-message-circle"/></svg></a> 
+							</div>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam commodo efficitur turpis vitae efficitur. Etiam a accumsan libero. Mauris eu nisl odio. Vestibulum sodales purus urna, non auctor neque viverra non. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum et mauris rutrum, scelerisque orci id, rutrum erat...</p>
+						</div>
+					</div>
+					<!-- Blog post -->
+					<div class="blog-post">
+						<div class="thumb">
+							<a href="blog.html">
+								<picture>
+								  <source srcset="img/blog/2.avif" type="image/avif">
+								  <img src="img/blog/2.jpg" alt="Red spiral staircase" width="802" height="337" loading="lazy" decoding="async">
+								</picture>
+							</a>
+						</div>
+						<div class="blog-content">
+							<div class="post-date">28 February 2018</div>
+							<h2><a href="blog.html">Why we restore before we rebuild</a></h2>
+							<div class="post-meta">
+								<a href="blog.html">John Doe <svg class="lucide" aria-hidden="true"><use href="#i-star"/></svg></a> 
+								<a href="blog.html?q=Restoration">Restoration <svg class="lucide" aria-hidden="true"><use href="#i-newspaper"/></svg></a> 
+								<a href="blog.html">23 <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg></a> 
+								<a href="blog.html">6 <svg class="lucide" aria-hidden="true"><use href="#i-message-circle"/></svg></a> 
+							</div>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam commodo efficitur turpis vitae efficitur. Etiam a accumsan libero. Mauris eu nisl odio. Vestibulum sodales purus urna, non auctor neque viverra non. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum et mauris rutrum, scelerisque orci id, rutrum erat...</p>
+						</div>
+					</div>
+					<!-- Blog post -->
+					<div class="blog-post">
+						<div class="thumb">
+							<a href="blog.html">
+								<picture>
+								  <source srcset="img/blog/3.avif" type="image/avif">
+								  <img src="img/blog/3.jpg" alt="Curved yellow facade against the sky" width="802" height="337" loading="lazy" decoding="async">
+								</picture>
+							</a>
+						</div>
+						<div class="blog-content">
+							<div class="post-date">28 February 2018</div>
+							<h2><a href="blog.html">Five materials we keep coming back to</a></h2>
+							<div class="post-meta">
+								<a href="blog.html">John Doe <svg class="lucide" aria-hidden="true"><use href="#i-star"/></svg></a> 
+								<a href="blog.html?q=Materials">Materials <svg class="lucide" aria-hidden="true"><use href="#i-newspaper"/></svg></a> 
+								<a href="blog.html">23 <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg></a> 
+								<a href="blog.html">6 <svg class="lucide" aria-hidden="true"><use href="#i-message-circle"/></svg></a> 
+							</div>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam commodo efficitur turpis vitae efficitur. Etiam a accumsan libero. Mauris eu nisl odio. Vestibulum sodales purus urna, non auctor neque viverra non. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum et mauris rutrum, scelerisque orci id, rutrum erat...</p>
+						</div>
+					</div>
+					<div class="pagination">
+						<a href="blog.html" aria-label="Page 1">01</a>
+				<a href="blog.html" class="active" aria-current="page" aria-label="Page 2">02</a>
+				<a href="blog.html" aria-label="Page 3">03</a>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-5 mt-5 mt-lg-0 sidebar">
+					<!-- widget -->
+					<div class="widget-area">
+						<form class="search" action="blog.html" method="get" role="search">
+							<label for="blog-search" class="visually-hidden">Search the blog</label>
+							<input type="search" id="blog-search" name="q" placeholder="enter keywords">
+							<button type="submit" aria-label="Search"><svg class="lucide" aria-hidden="true"><use href="#i-search"/></svg></button>
+						</form>
+					</div>
+					<!-- widget -->
+					<div class="widget-area">
+						<h3 class="widget-title">Categories</h3>
+						<ul>
+							<li><a href="blog.html?q=Residential">Residential</a></li>
+							<li><a href="blog.html?q=Restoration">Restoration</a></li>
+							<li><a href="blog.html?q=Materials">Materials</a></li>
+							<li><a href="blog.html?q=Daylight">Daylight</a></li>
+							<li><a href="blog.html?q=Design">Design</a></li>
+						</ul>
+					</div>
+					<!-- widget -->
+					<div class="widget-area">
+						<h3 class="widget-title">Recent Posts</h3>
+						<div class="rp-widget">
+							<div class="rp-widget-item">
+								<div class="thumb">
+									<picture>
+									  <source srcset="img/blog/recent-post/1.avif" type="image/avif">
+									  <img src="img/blog/recent-post/1.jpg" alt="" width="68" height="68" loading="lazy" decoding="async">
+									</picture>
+								</div>
+								<div class="rp-content">
+									<h4>Concrete that ages well</h4>
+									<p>28 February 2018</p>
+								</div>
+							</div>
+							<div class="rp-widget-item">
+								<div class="thumb">
+									<picture>
+									  <source srcset="img/blog/recent-post/2.avif" type="image/avif">
+									  <img src="img/blog/recent-post/2.jpg" alt="" width="68" height="68" loading="lazy" decoding="async">
+									</picture>
+								</div>
+								<div class="rp-content">
+									<h4>Design trends in 2018</h4>
+									<p>28 February 2018</p>
+								</div>
+							</div>
+							<div class="rp-widget-item">
+								<div class="thumb">
+									<picture>
+									  <source srcset="img/blog/recent-post/3.avif" type="image/avif">
+									  <img src="img/blog/recent-post/3.jpg" alt="" width="68" height="68" loading="lazy" decoding="async">
+									</picture>
+								</div>
+								<div class="rp-content">
+									<h4>Daylight in small homes</h4>
+									<p>28 February 2018</p>
+								</div>
+							</div>
+							<div class="rp-widget-item">
+								<div class="thumb">
+									<picture>
+									  <source srcset="img/blog/recent-post/4.avif" type="image/avif">
+									  <img src="img/blog/recent-post/4.jpg" alt="" width="68" height="68" loading="lazy" decoding="async">
+									</picture>
+								</div>
+								<div class="rp-content">
+									<h4>Minimal design in here</h4>
+									<p>28 February 2018</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- widget -->
+					<div class="widget-area">
+						<h3 class="widget-title">Quote of the day</h3>
+						<div class="quote-widget">
+							<span>“</span>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam commodo efficitur turpis vitae efficitur. Etiam a accumsan libero. Mauris eu nisl odio. </p>
+						</div>
+					</div>
+					<!-- widget -->
+					<div class="widget-area">
+						<h3 class="widget-title">Instagram</h3>
+						<div class="instagram-widget">
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/1.avif" type="image/avif"><img src="img/blog/instagram/1.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/2.avif" type="image/avif"><img src="img/blog/instagram/2.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/3.avif" type="image/avif"><img src="img/blog/instagram/3.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/4.avif" type="image/avif"><img src="img/blog/instagram/4.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/5.avif" type="image/avif"><img src="img/blog/instagram/5.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+							<a href="https://www.instagram.com/" aria-label="Arcade on Instagram"><picture><source srcset="img/blog/instagram/1.avif" type="image/avif"><img src="img/blog/instagram/1.jpg" alt="" width="88" height="88" loading="lazy" decoding="async"></picture></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Page section end -->
+	</main>
+
+
+	<!-- Footer section start -->
+	<footer class="footer-section">
+		<div class="footer-social">
+			<div class="social-links">
+				<a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a>
+				<a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+				<a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+				<a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+				<a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 offset-lg-3">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="about.html">About us</a></li>
+									<li><a href="service.html">Services</a></li>
+									<li><a href="portfolio.html">Portfolio</a></li>
+									<li><a href="blog.html">Blog</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="about.html#team">Our Team</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+									<li><a href="portfolio.html">Projects</a></li>
+									<li><a href="contact.html">Careers</a></li>
+									<li><a href="element.html">Elements</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="contact.html">Contact us</a></li>
+									<li><a href="contact.html#contact-form">Get a Quote</a></li>
+									<li><a href="blog.html">Studio News</a></li>
+									<li><a href="about.html#testimonials">Client Testimonials</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+     <div class="copyright">Copyright &copy; <span data-year>2026</span> All rights reserved.  <br>This template is made with <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg> by <a href="https://colorlib.com" target="_blank" rel="nofollow noopener">Colorlib</a></div>
+	</footer>
+	<!-- Footer section end -->
+
+
+
+	<!--====== Javascripts & Jquery ======-->
+	<script>window.KitConfig = { avifFallback: { selectors: ['.cta-image-box', '.testimonials-image-box'] } };</script>
+	<script src="js/kit/avif-fallback.js?v=3.0.1"></script>
+	<script src="js/main.min.js?v=3.0.1"></script>
+</body>
+</html>

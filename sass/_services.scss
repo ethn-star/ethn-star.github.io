@@ -1,0 +1,70 @@
+/*----------------------------------------*/
+/*  Service Section CSS
+/*----------------------------------------*/
+.service-box {
+	margin-bottom: 30px;
+}
+
+.service-box .sb-icon {
+	margin-bottom: 30px;
+	width: 100px;
+	height: 125px;
+	text-align: center;
+	position: relative;
+	overflow: hidden;
+	background-color: transparent;
+	transition: all 0.4s;
+}
+
+.service-box .sb-icon .sb-img-icon {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	transition: all 0.3s;
+}
+
+.service-box .sb-icon .sb-img-icon img {
+	opacity: 0.2;
+	width: auto;                 // width/height attributes (3.0): keep the proportional 1.0 size under max-height
+	max-height: 70px;
+	transition: all 0.3s;
+}
+
+.service-box .sb-icon::after {
+	content: "";
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: #fff;
+	left: 25px;
+	top: -80px;
+	        transform: rotate(-65deg);
+}
+
+.service-box .readmore {
+	font-size: 12px;
+	font-weight: 700;
+	color: #222222;
+	display: inline-block;
+	padding: 2px 0;
+	background-color: transparent;
+	transition: all 0.4s;
+}
+
+.service-box:hover .sb-icon {
+	background-color: #baff00;
+}
+
+.service-box:hover .sb-icon .sb-img-icon {
+	left: 15px;
+	margin-bottom: 5px;
+}
+
+.service-box:hover .sb-icon .sb-img-icon img {
+	opacity: 1;
+}
+
+.service-box:hover .readmore {
+	background-color: #baff00;
+	padding: 2px 10px;
+}

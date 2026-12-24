@@ -1,0 +1,18 @@
+// Bootstrap 5.3.8 variables set to the Bootstrap 4.0 proportions Arcade was drawn with.
+$enable-smooth-scroll: false;      // Bootstrap 4 had no smooth scrolling
+$enable-rfs: false;                // Bootstrap 4.0 headings had fixed sizes
+$grid-gutter-width: 30px;          // Bootstrap 4 gutter (Bootstrap 5: 1.5rem)
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px
+);                                 // no 1320px xxl container
+$link-color: #007bff;              // Bootstrap 4 primary
+$link-decoration: none;
+$link-hover-decoration: underline;
+$link-hover-color: #0056b3;
+$small-font-size: 80%;
+$headings-margin-bottom: .5rem;
+$nav-link-padding-y: .5rem;
+$nav-link-padding-x: 1rem;

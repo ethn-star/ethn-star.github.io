@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Arcade — Minimalist Architecture Studio</title>
+	<meta name="description" content="Arcade is an architecture studio template: a hero slider, services, a filterable project carousel, milestones, client logos and pages for the studio, its work, its journal and contact.">
+	<meta name="author" content="Colorlib">
+	<meta name="generator" content="Arcade 3.0.1">
+	<link rel="icon" href="img/favicon.ico" sizes="any">
+	<!-- Canonical URL: add <link rel="canonical"> with this page's live address once the site is online (see README, "SEO"). -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Arcade">
+	<meta property="og:title" content="Arcade — Minimalist Architecture Studio">
+	<meta property="og:description" content="Arcade is an architecture studio template: a hero slider, services, a filterable project carousel, milestones, client logos and pages for the studio, its work, its journal and contact.">
+	<meta property="og:image" content="img/og-image.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Arcade", "description": "Architecture studio for minimalist homes, buildings and restorations.", "url": "index.html", "logo": "img/logo.png", "image": "img/og-image.jpg", "email": "studio@example.com", "telephone": "+1 555 013 4223", "address": {"@type": "PostalAddress", "streetAddress": "1481 Lantern Lane", "addressLocality": "Fairview Bay", "addressRegion": "CA", "postalCode": "90000"}}</script>
+	<!-- Analytics: add your own Google Analytics 4 tag here (see README, "Analytics"), only after any consent your visitors need.
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+	<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+	-->
+	<link rel="preload" as="image" href="img/bg.avif" type="image/avif" fetchpriority="high">
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="vendor/fontawesome/7.3.1/css/fontawesome.subset.css?v=3.0.1">
+	<link rel="stylesheet" href="vendor/swiper/14.3.0/swiper-bundle.min.css?v=3.0.1">
+	<link rel="stylesheet" href="css/style.min.css?v=3.0.1">
+
+
+
+</head>
+<body>
+<!-- icons:start -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+</svg>
+<!-- icons:end -->
+	<a class="skip-link visually-hidden-focusable" href="#main">Skip to content</a>
+		
+	<!-- Header section start -->   
+	<header class="header-area">
+		<a href="index.html" class="logo-area">
+			<img src="img/logo.png" alt="Arcade" width="122" height="37">
+		</a>
+		<button type="button" class="nav-switch" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+			<svg class="lucide" aria-hidden="true"><use href="#i-menu"/></svg>
+		</button>
+		<div class="phone-number">+1 555 013 4223</div>
+		<nav class="nav-menu" id="site-nav" aria-label="Main">
+			<ul>
+				<li class="active"><a href="index.html" aria-current="page">Home</a></li>
+				<li><a href="about.html">About us</a></li>
+				<li><a href="service.html">Services</a></li>
+				<li><a href="portfolio.html">Portfolio</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<!-- Header section end -->
+
+	<main id="main">   
+
+
+	<!-- Hero section start -->
+	<section class="hero-section">
+		<!-- left social link ber -->
+		<div class="left-bar">
+			<div class="left-bar-content">
+				<div class="social-links">
+					<a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a>
+					<a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+					<a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+					<a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+					<a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+				</div>
+			</div>
+		</div>
+		<!-- hero slider area -->
+		<div class="hero-slider">
+			<div class="hero-slide-item set-bg" style="background-image: url('img/bg.jpg'); background-image: image-set(url('img/bg.avif') type('image/avif'), url('img/bg.jpg') type('image/jpeg'));">
+				<div class="slide-inner">
+					<div class="slide-content">
+					<h1>Minimalistic <br>Architecture <br> and more</h1>
+					<a href="portfolio.html" class="site-btn sb-light">See Project</a>
+					</div>	
+				</div>
+			</div>	
+			<div class="hero-slide-item set-bg" style="background-image: url('img/bg-2.jpg'); background-image: image-set(url('img/bg-2.avif') type('image/avif'), url('img/bg-2.jpg') type('image/jpeg'));">
+				<div class="slide-inner">
+					<div class="slide-content">
+					<h2>Spaces <br>shaped by <br>light</h2>
+					<a href="portfolio.html" class="site-btn sb-light">See Project</a>
+					</div>	
+				</div>
+			</div>	
+		</div>
+		<div class="slide-num-holder" id="snh-1"></div>
+		<div class="hero-right-text">architecture</div>
+	</section>
+	<!-- Hero section end -->
+
+
+	<!-- Intro section start -->
+	<section class="intro-section pt100 pb50">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-7 intro-text mb-5 mb-lg-0">
+					<h2 class="sp-title">We are a creative Architecture<span>Studio</span></h2>
+					<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellentesque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris malesuada, accumsan pellentesque ipsum. Nunc dapibus, libero ut pulvinar accumsan, tortor nisl iaculis ligula. Curabitur finibus dolor vel lectus pretium interdum a eget ante. Morbi rhoncus feugiat imperdiet. Curabitur non maximus leo. Nulla in ipsum sed magna egestas bibendum. Integer in sem sagittis, commodo mi sit amet, commodo nibh. Suspendisse potenti. Aliquam erat volutpat. </p>
+					<a href="portfolio.html" class="site-btn sb-dark">See Project</a>
+				</div>
+				<div class="col-lg-5 pt-4">
+					<picture>
+					  <source srcset="img/intro.avif" type="image/avif">
+					  <img src="img/intro.png" alt="Wooden spiral staircase seen from above" width="461" height="512" loading="lazy" decoding="async">
+					</picture>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Intro section end -->
+
+
+	<!-- Service section start -->
+	<section class="service-section spad">
+		<div class="container">
+			<div class="section-title">
+				<h2>Services</h2>
+			</div>
+			<div class="row">
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/1.avif" type="image/avif">
+								  <img src="img/icon/dark/1.png" alt="" width="59" height="52" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Plans and Projects</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Plans and Projects">READ MORE</a>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/2.avif" type="image/avif">
+								  <img src="img/icon/dark/2.png" alt="" width="59" height="43" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Conceptual Architecture</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Conceptual Architecture">READ MORE</a>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/3.avif" type="image/avif">
+								  <img src="img/icon/dark/3.png" alt="" width="68" height="81" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Apartment Buildings</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Apartment Buildings">READ MORE</a>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/4.avif" type="image/avif">
+								  <img src="img/icon/dark/4.png" alt="" width="68" height="83" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Skyscraper Buildings</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Skyscraper Buildings">READ MORE</a>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/5.avif" type="image/avif">
+								  <img src="img/icon/dark/5.png" alt="" width="69" height="59" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Documentation</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Documentation">READ MORE</a>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<div class="service-box">
+						<div class="sb-icon">
+							<div class="sb-img-icon">
+								<picture>
+								  <source srcset="img/icon/dark/6.avif" type="image/avif">
+								  <img src="img/icon/dark/6.png" alt="" width="69" height="63" loading="lazy" decoding="async">
+								</picture>
+							</div>
+						</div>
+						<h3>Restoration Projects</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+						<a href="service.html" class="readmore" aria-label="Read more: Restoration Projects">READ MORE</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Service section end -->
+
+
+
+	<!-- CTA section start -->
+	<section class="cta-section pt100 pb50">
+		<div class="cta-image-box"></div>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-7 ps-lg-0 offset-lg-5 cta-content">
+					<h2 class="sp-title">Dare to dream of a modern <span>home</span></h2>
+					<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellentesque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris malesuada, accumsan pellentesque ipsum. Nunc dapibus, libero ut pulvinar accumsan, tortor nisl iaculis ligula. Curabitur finibus dolor vel lectus pretium interdum a eget ante. </p>
+					<div class="cta-icons">
+						<div class="cta-img-icon">
+							<picture>
+							  <source srcset="img/icon/light/1.avif" type="image/avif">
+							  <img src="img/icon/light/1.png" alt="" width="59" height="52" loading="lazy" decoding="async">
+							</picture>
+						</div>
+						<div class="cta-img-icon">
+							<picture>
+							  <source srcset="img/icon/light/2.avif" type="image/avif">
+							  <img src="img/icon/light/2.png" alt="" width="59" height="43" loading="lazy" decoding="async">
+							</picture>
+						</div>
+						<div class="cta-img-icon">
+							<picture>
+							  <source srcset="img/icon/color/3.avif" type="image/avif">
+							  <img src="img/icon/color/3.png" alt="" width="68" height="81" loading="lazy" decoding="async">
+							</picture>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- CTA section end -->
+
+
+	<!-- Milestones section Start -->
+	<section class="milestones-section spad">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-3 col-md-6">
+					<div class="milestone">
+						<h2>14</h2>
+						<p>Years <br>of <br>Experience</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="milestone">
+						<h2>237</h2>
+						<p>Projects <br>Taken</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="milestone">
+						<h2>11k</h2>
+						<p>Happy <br>Clients</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="milestone">
+						<h2>12</h2>
+						<p>Awards <br>Won</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Milestones section end -->
+
+
+	<!-- Projects section start -->
+	<div class="projects-section pb50">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-3">
+					<div class="section-title">
+						<h2>Projects</h2>
+					</div>
+				</div>
+				<div class="col-lg-9">
+					<ul class="projects-filter-nav" aria-label="Filter projects">
+						<li class="btn-filter" data-filter="*"><button type="button" class="kit-filter-btn" aria-pressed="false">All</button></li>
+						<li class="btn-filter" data-filter=".rest"><button type="button" class="kit-filter-btn" aria-pressed="false">Restorations</button></li>
+						<li class="btn-filter" data-filter=".build"><button type="button" class="kit-filter-btn" aria-pressed="false">Buildings</button></li>
+						<li class="btn-filter" data-filter=".apart"><button type="button" class="kit-filter-btn" aria-pressed="false">Apartments</button></li>
+					</ul>
+				</div>
+			</div>
+		</div>                      
+		<div id="projects-carousel" class="projects-slider">
+			<div class="single-project set-bg rest" style="background-image: url('img/projects/1.jpg'); background-image: image-set(url('img/projects/1.avif') type('image/avif'), url('img/projects/1.jpg') type('image/jpeg'));">
+				<div class="project-content">
+					<h2>Biggest <br> Restorations</h2>
+					<p>Jan 19, 2018</p>
+					<a href="portfolio.html" class="seemore">See Project</a>
+				</div>
+			</div>
+			<div class="single-project set-bg build" style="background-image: url('img/projects/2.jpg'); background-image: image-set(url('img/projects/2.avif') type('image/avif'), url('img/projects/2.jpg') type('image/jpeg'));">
+				<div class="project-content">
+					<h2>Office <br> Building</h2>
+					<p>Jan 19, 2018</p>
+					<a href="portfolio.html" class="seemore">See Project</a>
+				</div>
+			</div>
+			<div class="single-project set-bg apart" style="background-image: url('img/projects/3.jpg'); background-image: image-set(url('img/projects/3.avif') type('image/avif'), url('img/projects/3.jpg') type('image/jpeg'));">
+				<div class="project-content">
+					<h2>Nice <br> Apartments</h2>
+					<p>Jan 19, 2018</p>
+					<a href="portfolio.html" class="seemore">See Project</a>
+				</div>
+			</div>
+			<div class="single-project set-bg rest" style="background-image: url('img/projects/4.jpg'); background-image: image-set(url('img/projects/4.avif') type('image/avif'), url('img/projects/4.jpg') type('image/jpeg'));">
+				<div class="project-content">
+					<h2>Biggest <br> Restorations</h2>
+					<p>Jan 19, 2018</p>
+					<a href="portfolio.html" class="seemore">See Project</a>
+				</div>
+			</div>
+			<div class="single-project set-bg apart" style="background-image: url('img/projects/2.jpg'); background-image: image-set(url('img/projects/2.avif') type('image/avif'), url('img/projects/2.jpg') type('image/jpeg'));">
+				<div class="project-content">
+					<h2>Office <br> Building</h2>
+					<p>Jan 19, 2018</p>
+					<a href="portfolio.html" class="seemore">See Project</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Projects section end -->
+
+
+	<!-- Clients section start -->
+	<div class="client-section spad">
+		<div class="container">
+			<div id="client-carousel" class="client-slider">
+				<div class="single-brand">
+					<a href="portfolio.html">
+						<img src="img/clients/northline.svg" alt="Northline Builders" width="116" height="42" loading="lazy" decoding="async">
+					</a>
+				</div>
+				<div class="single-brand">
+					<a href="portfolio.html">
+						<img src="img/clients/pale-harbour.svg" alt="Pale Harbour" width="129" height="63" loading="lazy" decoding="async">
+					</a>
+				</div>
+				<div class="single-brand">
+					<a href="portfolio.html">
+						<img src="img/clients/halcyon.svg" alt="Halcyon" width="181" height="32" loading="lazy" decoding="async">
+					</a>
+				</div>
+				<div class="single-brand">
+					<a href="portfolio.html">
+						<img src="img/clients/sa-studio.svg" alt="S/A Studio" width="59" height="47" loading="lazy" decoding="async">
+					</a>
+				</div>
+				<div class="single-brand">
+					<a href="portfolio.html">
+						<img src="img/clients/southward.svg" alt="Southward Homes" width="187" height="47" loading="lazy" decoding="async">
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Clients section end -->
+	</main>
+
+
+	<!-- Footer section start -->
+	<footer class="footer-section">
+		<div class="footer-social">
+			<div class="social-links">
+				<a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a>
+				<a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+				<a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+				<a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+				<a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 offset-lg-3">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="about.html">About us</a></li>
+									<li><a href="service.html">Services</a></li>
+									<li><a href="portfolio.html">Portfolio</a></li>
+									<li><a href="blog.html">Blog</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="about.html#team">Our Team</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+									<li><a href="portfolio.html">Projects</a></li>
+									<li><a href="contact.html">Careers</a></li>
+									<li><a href="element.html">Elements</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="contact.html">Contact us</a></li>
+									<li><a href="contact.html#contact-form">Get a Quote</a></li>
+									<li><a href="blog.html">Studio News</a></li>
+									<li><a href="about.html#testimonials">Client Testimonials</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+     <div class="copyright">Copyright &copy; <span data-year>2026</span> All rights reserved.  <br>This template is made with <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg> by <a href="https://colorlib.com" target="_blank" rel="nofollow noopener">Colorlib</a></div>
+
+	</footer>
+	<!-- Footer section end -->
+
+
+
+
+	<!--====== Javascripts & Jquery ======-->
+	<script>window.KitConfig = { avifFallback: { selectors: ['.cta-image-box', '.testimonials-image-box'] } };</script>
+	<script src="js/kit/avif-fallback.js?v=3.0.1"></script>
+	<script src="vendor/swiper/14.3.0/swiper-bundle.min.js?v=3.0.1"></script>
+	<script src="js/kit/sliders.js?v=3.0.1"></script>
+	<script src="js/main.min.js?v=3.0.1"></script>
+</body>
+</html>

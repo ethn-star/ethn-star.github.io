@@ -1,0 +1,86 @@
+/*----------------------------------------*/
+/*  Portfolio page CSS
+/*----------------------------------------*/
+.portfolio-filter {
+	list-style: none;
+}
+
+.portfolio-filter li {
+	display: inline-block;
+	margin-right: 40px;
+	font-size: 14px;
+	color: #222;
+	cursor: pointer;
+	font-weight: 500;
+}
+
+.portfolio-filter li.active {
+	text-decoration: underline;
+	-webkit-text-decoration-color: #2046f2;
+	        text-decoration-color: #2046f2;
+}
+
+.portfolio-warp {
+	display: block;
+	overflow: hidden;
+}
+
+// 1.0 laid the grid out with Isotope masonry (and JS-set heights); 3.0 uses a CSS grid with the
+// same 5-column units: a square item is one unit, .grid-wide 2×2, .grid-long 2×1.
+#portfolio {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	grid-auto-flow: dense;
+}
+
+.portfolio-warp .grid-item {
+	position: relative;
+	aspect-ratio: 1;
+	background-position: center;
+}
+
+.portfolio-warp .grid-item.grid-wide {
+	grid-column: span 2;
+	grid-row: span 2;
+}
+
+.portfolio-warp .grid-item.grid-long {
+	grid-column: span 2;
+	aspect-ratio: 2;
+}
+
+.portfolio-warp .grid-item a {
+	width: 100%;
+	height: 100%;
+	display: block;
+	background: rgba(186, 255, 0, 0.45);
+	opacity: 0;
+	transition: all 0.4s;
+}
+
+.portfolio-warp .grid-item a:after {
+	position: absolute;
+	content: "+";
+	left: 50%;
+	top: 60%;
+	width: 48px;
+	margin-left: -24px;
+	margin-top: -24px;
+	color: #fff;
+	font-size: 48px;
+	line-height: 48px;
+	text-align: center;
+	transition: all 0.4s;
+	text-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.portfolio-warp .grid-item:hover a,
+.portfolio-warp .grid-item a:focus-visible {
+	opacity: 1;
+}
+
+.portfolio-warp .grid-item:hover a:after,
+.portfolio-warp .grid-item a:focus-visible:after {
+	top: 50%;
+}
+

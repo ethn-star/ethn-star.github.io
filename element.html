@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Design Elements — Arcade Architecture</title>
+	<meta name="description" content="Buttons, accordions, tabs, progress rings, milestones and icon boxes from the Arcade architecture template.">
+	<meta name="author" content="Colorlib">
+	<meta name="generator" content="Arcade 3.0.1">
+	<link rel="icon" href="img/favicon.ico" sizes="any">
+	<!-- Canonical URL: add <link rel="canonical"> with this page's live address once the site is online (see README, "SEO"). -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Arcade">
+	<meta property="og:title" content="Design Elements — Arcade Architecture">
+	<meta property="og:description" content="Buttons, accordions, tabs, progress rings, milestones and icon boxes from the Arcade architecture template.">
+	<meta property="og:image" content="img/og-image.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<!-- Analytics: add your own Google Analytics 4 tag here (see README, "Analytics"), only after any consent your visitors need.
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+	<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+	-->
+	<link rel="preload" as="image" href="img/header-bg-2.avif" type="image/avif" fetchpriority="high">
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="vendor/fontawesome/7.3.1/css/fontawesome.subset.css?v=3.0.1">
+	<link rel="stylesheet" href="css/style.min.css?v=3.0.1">
+
+
+
+</head>
+<body>
+<!-- icons:start -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+</svg>
+<!-- icons:end -->
+	<a class="skip-link visually-hidden-focusable" href="#main">Skip to content</a>
+		
+	<!-- Header section start -->   
+	<header class="header-area">
+		<a href="index.html" class="logo-area">
+			<img src="img/logo.png" alt="Arcade" width="122" height="37">
+		</a>
+		<button type="button" class="nav-switch" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+			<svg class="lucide" aria-hidden="true"><use href="#i-menu"/></svg>
+		</button>
+		<div class="phone-number">+1 555 013 4223</div>
+		<nav class="nav-menu" id="site-nav" aria-label="Main">
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About us</a></li>
+				<li><a href="service.html">Services</a></li>
+				<li><a href="portfolio.html">Portfolio</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<!-- Header section end -->
+
+	<main id="main">   
+
+
+	<!-- Page header section start -->
+	<section class="page-header-section set-bg" style="background-image: url('img/header-bg-2.jpg'); background-image: image-set(url('img/header-bg-2.avif') type('image/avif'), url('img/header-bg-2.jpg') type('image/jpeg'));">
+		<div class="container">
+			<h1 class="header-title">Elements<span>.</span></h1>
+		</div>
+	</section>
+	<!-- Page header section end -->
+
+
+	<!-- Page section start -->	
+	<section class="page-section spad">
+		<div class="container">
+			<!-- Single element -->
+			<div class="element">
+				<div class="section-title">
+					<h2>Buttons</h2>
+				</div>
+				<div class="buttons">
+					<button class="site-btn sb-dark me-5">See Project</button>
+					<button class="site-btn sb-solid-color me-5">See Project</button>
+					<button class="site-btn sb-solid-dark">See Project</button>
+				</div>
+			</div>
+			<!-- Single element -->
+			<div class="element">
+				<div class="section-title">
+					<h2>Accordions & tabs</h2>
+				</div>
+				<div class="row">
+					<!-- Accordions -->
+					<div class="col-md-6">
+						<div id="accordion" class="accordion-area">
+							<div class="panel">
+								<div class="panel-header" id="headingOne">
+									Mauris pharetra libero turpis, congue ultrices turpis consectetur 
+									<button class="panel-link" aria-labelledby="headingOne" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1"></button>
+								</div>
+								<div id="collapse1" class="collapse" aria-labelledby="headingOne" data-bs-parent="#accordion">
+									<div class="panel-body">
+										<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada, accumsan pellentesque ipsum. Nunc dapibus, libero ut pulvinar accumsan, tortor nisl iaculis ligula. </p>
+									</div>
+								</div>
+							</div>
+							<div class="panel">
+								<div class="panel-header" id="headingTwo">
+									Etiam ut augue et felis cursus bibendum sit amet ac justo
+									<button class="panel-link" aria-labelledby="headingTwo" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2"></button>
+								</div>
+								<div id="collapse2" class="collapse" aria-labelledby="headingTwo" data-bs-parent="#accordion">
+									<div class="panel-body">
+										<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada, accumsan pellentesque ipsum. Nunc dapibus, libero ut pulvinar accumsan, tortor nisl iaculis ligula. </p>
+									</div>
+								</div>
+							</div>
+							<div class="panel">
+								<div class="panel-header active" id="headingThree">
+									Etiam ut augue et felis cursus bibendum sit amet ac justo
+									<button class="panel-link" aria-labelledby="headingThree" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="true" aria-controls="collapse3"></button>
+								</div>
+								<div id="collapse3" class="collapse show" aria-labelledby="headingThree" data-bs-parent="#accordion">
+									<div class="panel-body">
+										<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada, accumsan pellentesque ipsum. Nunc dapibus, libero ut pulvinar accumsan, tortor nisl iaculis ligula. </p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-6">
+						<div class="tab-element">
+							<ul class="nav nav-tabs" id="myTab" role="tablist">
+								<li class="nav-item">
+									<a class="nav-link active" id="1-tab" data-bs-toggle="tab" href="#tab-1" role="tab" aria-controls="tab-1" aria-selected="true">Pellentesque lorem </a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link" id="2-tab" data-bs-toggle="tab" href="#tab-2" role="tab" aria-controls="tab-2" aria-selected="false">Etiam ut augue</a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link" id="3-tab" data-bs-toggle="tab" href="#tab-3" role="tab" aria-controls="tab-3" aria-selected="false">Congue ultrices</a>
+								</li>
+							</ul>
+							<div class="tab-content" id="myTabContent">
+								<!-- single tab content -->
+								<div class="tab-pane fade show active" id="tab-1" role="tabpanel" aria-labelledby="1-tab">
+									<div class="row">
+										<div class="col-md-6">
+											<picture>
+											  <source srcset="img/element.avif" type="image/avif">
+											  <img src="img/element.jpg" alt="Glass and metal facade of a modern apartment block" width="500" height="409" loading="lazy" decoding="async">
+											</picture>
+										</div>
+										<div class="col-md-6">
+											<h4>Mauris pharetra libero turpis</h4>
+											<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada.</p>
+										</div>
+									</div>
+								</div>
+								<div class="tab-pane fade" id="tab-2" role="tabpanel" aria-labelledby="2-tab">
+									<div class="row">
+										<div class="col-md-6">
+											<picture>
+											  <source srcset="img/element.avif" type="image/avif">
+											  <img src="img/element.jpg" alt="Glass and metal facade of a modern apartment block" width="500" height="409" loading="lazy" decoding="async">
+											</picture>
+										</div>
+										<div class="col-md-6">
+											<h4>Mauris pharetra libero turpis 2</h4>
+											<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada.</p>
+										</div>
+									</div>
+								</div>
+								<div class="tab-pane fade" id="tab-3" role="tabpanel" aria-labelledby="3-tab">
+									<div class="row">
+										<div class="col-md-6">
+											<picture>
+											  <source srcset="img/element.avif" type="image/avif">
+											  <img src="img/element.jpg" alt="Glass and metal facade of a modern apartment block" width="500" height="409" loading="lazy" decoding="async">
+											</picture>
+										</div>
+										<div class="col-md-6">
+											<h4>Mauris pharetra libero turpis 3</h4>
+											<p>Pellentesque lorem dolor, malesuada eget tortor vitae, tristique lacinia lectus. Pellen te sque sed accumsan risus, id aliquam nulla. Integer lorem risus, feugiat at mauris m alesuada.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Single element -->
+			<div class="element">
+				<div class="section-title">
+					<h2>Loaders</h2>
+				</div>
+				<div class="row">
+					<div class="col-lg-3 col-md-6">
+						<div class="circle-progress">
+							<div id="progress1" class="prog-circle" data-value="0.75"></div>
+							<div class="progress-info">
+								<h2>75%</h2>
+							</div>
+							<div class="prog-title">
+								<h3>Fun Times</h3>
+							</div>			
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="circle-progress">
+							<div id="progress2" class="prog-circle" data-value="0.83"></div>
+							<div class="progress-info">
+								<h2>83%</h2>
+							</div>
+							<div class="prog-title">
+								<h3>Hard Work</h3>
+							</div>			
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="circle-progress">
+							<div id="progress3" class="prog-circle" data-value="0.25"></div>
+							<div class="progress-info">
+								<h2>25%</h2>
+							</div>
+							<div class="prog-title">
+								<h3>Inspiration</h3>
+							</div>			
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="circle-progress">
+							<div id="progress4" class="prog-circle" data-value="0.95"></div>
+							<div class="progress-info">
+								<h2>95%</h2>
+							</div>
+							<div class="prog-title">
+								<h3>Creativity</h3>
+							</div>			
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="element">
+				<div class="section-title">
+					<h2>Milestones</h2>
+				</div>
+				<div class="row">
+					<div class="col-lg-3 col-md-6">
+						<div class="milestone">
+							<h2>14</h2>
+							<p>Years <br>of <br>Experience</p>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="milestone">
+							<h2>237</h2>
+							<p>Projects <br>Taken</p>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="milestone">
+							<h2>11k</h2>
+							<p>Happy <br>Clients</p>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<div class="milestone">
+							<h2>12</h2>
+							<p>Awards <br>Won</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="element">
+				<div class="section-title">
+					<h2>Icon boxes</h2>
+				</div>
+				<div class="row">
+					<div class="col-lg-4 col-md-6">
+						<div class="service-box">
+							<div class="sb-icon">
+								<div class="sb-img-icon">
+									<picture>
+									  <source srcset="img/icon/dark/1.avif" type="image/avif">
+									  <img src="img/icon/dark/1.png" alt="" width="59" height="52" loading="lazy" decoding="async">
+									</picture>
+								</div>
+							</div>
+							<h3>Plans and Projects</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+							<a href="service.html" class="readmore" aria-label="Read more: Plans and Projects">READ MORE</a>
+						</div>
+					</div>
+					<div class="col-lg-4 col-md-6">
+						<div class="service-box">
+							<div class="sb-icon">
+								<div class="sb-img-icon">
+									<picture>
+									  <source srcset="img/icon/dark/2.avif" type="image/avif">
+									  <img src="img/icon/dark/2.png" alt="" width="59" height="43" loading="lazy" decoding="async">
+									</picture>
+								</div>
+							</div>
+							<h3>Conceptual Architecture</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+							<a href="service.html" class="readmore" aria-label="Read more: Conceptual Architecture">READ MORE</a>
+						</div>
+					</div>
+					<div class="col-lg-4 col-md-6">
+						<div class="service-box">
+							<div class="sb-icon">
+								<div class="sb-img-icon">
+									<picture>
+									  <source srcset="img/icon/dark/3.avif" type="image/avif">
+									  <img src="img/icon/dark/3.png" alt="" width="68" height="81" loading="lazy" decoding="async">
+									</picture>
+								</div>
+							</div>
+							<h3>Apartment Buildings</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed dui eget lorem tincidunt.</p>
+							<a href="service.html" class="readmore" aria-label="Read more: Apartment Buildings">READ MORE</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Page section end -->
+	</main>
+
+
+	<!-- Footer section start -->
+	<footer class="footer-section">
+		<div class="footer-social">
+			<div class="social-links">
+				<a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a>
+				<a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+				<a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+				<a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+				<a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 offset-lg-3">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="about.html">About us</a></li>
+									<li><a href="service.html">Services</a></li>
+									<li><a href="portfolio.html">Portfolio</a></li>
+									<li><a href="blog.html">Blog</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="about.html#team">Our Team</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+									<li><a href="portfolio.html">Projects</a></li>
+									<li><a href="contact.html">Careers</a></li>
+									<li><a href="element.html">Elements</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="footer-item">
+								<ul>
+									<li><a href="contact.html">Contact us</a></li>
+									<li><a href="contact.html#contact-form">Get a Quote</a></li>
+									<li><a href="blog.html">Studio News</a></li>
+									<li><a href="about.html#testimonials">Client Testimonials</a></li>
+									<li><a href="element.html#accordion">FAQ</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+     <div class="copyright">Copyright &copy; <span data-year>2026</span> All rights reserved.  <br>This template is made with <svg class="lucide" aria-hidden="true"><use href="#i-heart"/></svg> by <a href="https://colorlib.com" target="_blank" rel="nofollow noopener">Colorlib</a></div>
+	</footer>
+	<!-- Footer section end -->
+
+
+
+
+	<!--====== Javascripts & Jquery ======-->
+	<script>window.KitConfig = { avifFallback: { selectors: ['.cta-image-box', '.testimonials-image-box'] } };</script>
+	<script src="js/kit/avif-fallback.js?v=3.0.1"></script>
+	<script src="vendor/bootstrap/5.3.8/js/bootstrap.bundle.min.js?v=3.0.1"></script>
+	<script src="js/main.min.js?v=3.0.1"></script>
+</body>
+</html>
