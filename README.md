@@ -1,1 +1,1 @@
-# ethn-star.github.io
+# https://ethn-star.github.io/
